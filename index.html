@@ -6,7 +6,7 @@
     <title>Le Carnet des Problèmes — Tequil'Island</title>
     <!-- Chargement de Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Polices Google Fonts : Russo One / Outfit & Inter -->
+    <!-- Polices Google Fonts : Russo One, Outfit & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@700;800;900&family=Russo+One&display=swap" rel="stylesheet">
@@ -24,17 +24,17 @@
                     },
                     colors: {
                         island: {
-                            950: '#0b0618',
-                            900: '#120924',
-                            850: '#160d2b',
-                            800: '#1d1238',
+                            950: '#070b19',
+                            900: '#0d1326',
+                            850: '#131b36',
+                            800: '#1b264a',
                         },
                         neon: {
                             pink: '#ec4899',
                             magenta: '#ff2e93',
-                            coral: '#ff5e4d',
+                            coral: '#fb7185',
                             orange: '#ff7b39',
-                            gold: '#facc15',
+                            gold: '#fbbf24',
                             cyan: '#22d3ee',
                             violet: '#a855f7',
                         }
@@ -77,70 +77,62 @@
             background: linear-gradient(
                 180deg,
                 #ff6a4d 0%,
-                #e03e8c 28%,
-                #6b21a8 65%,
-                #120924 100%
+                #e03e8c 26%,
+                #3b1c7a 64%,
+                #070b19 100%
             );
         }
 
-        /* Titre 3D incliné métallique bleu glacier / lavande */
+        /* Titre 3D incliné métallique bleu glacier / or */
         .title-3d-ice {
             font-family: 'Russo One', 'Outfit', sans-serif;
-            background: linear-gradient(180deg, #ffffff 0%, #bae6fd 38%, #c084fc 82%, #e879f9 100%);
+            background: linear-gradient(180deg, #ffffff 0%, #bae6fd 40%, #38bdf8 78%, #fbbf24 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             transform: skewX(-6deg) rotate(-1.5deg);
-            filter: drop-shadow(0px 3px 0px #2e1065) drop-shadow(0px 6px 14px rgba(192, 132, 252, 0.45));
+            filter: drop-shadow(0px 3px 0px #0f172a) drop-shadow(0px 6px 14px rgba(34, 211, 238, 0.38));
             letter-spacing: 0.03em;
         }
 
         /* Bouton pilule principal lumineux Corail-Orange */
         .confessionnal-pill-btn {
-            background: linear-gradient(90deg, #ff7a45 0%, #ff4769 100%);
+            background: linear-gradient(90deg, #ff7a45 0%, #fb7185 50%, #ec4899 100%);
             box-shadow:
-                0 0 0 2px rgba(255, 190, 130, 0.45),
-                0 8px 28px -2px rgba(255, 82, 92, 0.75),
+                0 0 0 2px rgba(251, 191, 36, 0.45),
+                0 8px 28px -2px rgba(251, 113, 133, 0.72),
                 inset 0 2px 6px rgba(255, 255, 255, 0.35);
         }
         .confessionnal-pill-btn:hover {
             box-shadow:
-                0 0 0 2px rgba(255, 215, 160, 0.75),
-                0 10px 34px 0px rgba(255, 82, 92, 0.9),
+                0 0 0 2px rgba(251, 191, 36, 0.75),
+                0 10px 34px 0px rgba(251, 113, 133, 0.9),
                 inset 0 2px 8px rgba(255, 255, 255, 0.45);
         }
 
         /* Bordures néon fines des cartes */
-        .card-neon-pink {
-            border: 1.5px solid rgba(236, 72, 153, 0.85);
-            box-shadow: 0 0 18px -4px rgba(236, 72, 153, 0.35), inset 0 0 16px rgba(236, 72, 153, 0.08);
+        .card-neon-cyan {
+            border: 1.5px solid rgba(34, 211, 238, 0.75);
+            box-shadow: 0 0 18px -4px rgba(34, 211, 238, 0.28), inset 0 0 16px rgba(34, 211, 238, 0.06);
         }
         .card-neon-gold {
-            border: 1.5px solid rgba(250, 204, 21, 0.85);
-            box-shadow: 0 0 18px -4px rgba(250, 204, 21, 0.3), inset 0 0 16px rgba(250, 204, 21, 0.07);
-        }
-        .card-neon-cyan {
-            border: 1.5px solid rgba(34, 211, 238, 0.85);
-            box-shadow: 0 0 18px -4px rgba(34, 211, 238, 0.32), inset 0 0 16px rgba(34, 211, 238, 0.07);
+            border: 1.5px solid rgba(251, 191, 36, 0.8);
+            box-shadow: 0 0 18px -4px rgba(251, 191, 36, 0.28), inset 0 0 16px rgba(251, 191, 36, 0.06);
         }
         .card-neon-coral {
-            border: 1.5px solid rgba(251, 113, 133, 0.85);
-            box-shadow: 0 0 18px -4px rgba(251, 113, 133, 0.32), inset 0 0 16px rgba(251, 113, 133, 0.07);
-        }
-        .card-neon-violet {
-            border: 1.5px solid rgba(168, 85, 247, 0.85);
-            box-shadow: 0 0 18px -4px rgba(168, 85, 247, 0.35), inset 0 0 16px rgba(168, 85, 247, 0.08);
+            border: 1.5px solid rgba(251, 113, 133, 0.8);
+            box-shadow: 0 0 18px -4px rgba(251, 113, 133, 0.3), inset 0 0 16px rgba(251, 113, 133, 0.07);
         }
     </style>
 </head>
-<body class="bg-island-950 text-slate-100 font-sans antialiased min-h-screen flex flex-col selection:bg-neon-magenta selection:text-white overflow-x-hidden">
+<body class="bg-island-950 text-slate-100 font-sans antialiased min-h-screen flex flex-col selection:bg-neon-coral selection:text-white overflow-x-hidden">
 
     <!-- Conteneur de notifications Toast -->
     <div id="toast-container" class="fixed bottom-20 sm:bottom-6 right-4 left-4 sm:left-auto z-50 flex flex-col items-center sm:items-end gap-2 pointer-events-none"></div>
 
-    <!-- EN-TÊTE COUCHER DE SOLEIL TROPICAL + LOGO OFFICIEL BDE -->
+    <!-- EN-TÊTE COUCHER DE SOLEIL TROPICAL + LOGO OFFICIEL -->
     <header class="relative sunset-hero-bg overflow-hidden pt-3 pb-4 select-none">
         <!-- Silhouettes de palmiers gauche et droite -->
-        <svg class="absolute left-0 top-0 h-52 sm:h-64 w-36 sm:w-52 text-[#1d0b36]/75 pointer-events-none" viewBox="0 0 200 260" fill="currentColor" aria-hidden="true">
+        <svg class="absolute left-0 top-0 h-52 sm:h-64 w-36 sm:w-52 text-[#0d1326]/75 pointer-events-none" viewBox="0 0 200 260" fill="currentColor" aria-hidden="true">
             <path d="M-10,260 Q18,170 42,95 Q48,95 45,105 Q25,180 6,260 Z"/>
             <path d="M43,96 C15,72 -15,82 -25,102 C-5,92 18,90 40,101 Z"/>
             <path d="M44,94 C28,55 -2,45 -22,58 C2,58 22,68 41,97 Z"/>
@@ -149,7 +141,7 @@
             <path d="M43,98 C12,102 -12,124 -18,148 C-2,128 18,112 42,103 Z"/>
         </svg>
 
-        <svg class="absolute right-0 top-0 h-52 sm:h-64 w-36 sm:w-52 text-[#1d0b36]/75 pointer-events-none scale-x-[-1]" viewBox="0 0 200 260" fill="currentColor" aria-hidden="true">
+        <svg class="absolute right-0 top-0 h-52 sm:h-64 w-36 sm:w-52 text-[#0d1326]/75 pointer-events-none scale-x-[-1]" viewBox="0 0 200 260" fill="currentColor" aria-hidden="true">
             <path d="M-10,260 Q18,170 42,95 Q48,95 45,105 Q25,180 6,260 Z"/>
             <path d="M43,96 C15,72 -15,82 -25,102 C-5,92 18,90 40,101 Z"/>
             <path d="M44,94 C28,55 -2,45 -22,58 C2,58 22,68 41,97 Z"/>
@@ -158,26 +150,34 @@
             <path d="M43,98 C12,102 -12,124 -18,148 C-2,128 18,112 42,103 Z"/>
         </svg>
 
-        <!-- LOGO OFFICIEL TEQUIL'ISLAND (Ailes blanches, anneau lumineux doré, îlot tropical et typographie 3D dorée) -->
-        <!-- LOGO OFFICIEL TEQUIL'ISLAND PNG -->
-       <div class="relative z-10 max-w-xs sm:max-w-sm mx-auto px-4 pt-1 pb-2 flex flex-col items-center justify-center animate-float-slow">
-           <img src="./logo.png" alt="Logo Tequil'Island" class="w-60 sm:w-72 h-auto object-contain drop-shadow-[0_10px_24px_rgba(0,0,0,0.65)]">
-       </div>
+        <!-- LOGO OFFICIEL TEQUIL'ISLAND PNG AVEC REPLI PROPRE -->
+        <div class="relative z-10 max-w-xs sm:max-w-sm mx-auto px-4 pt-1 pb-2 flex flex-col items-center justify-center animate-float-slow">
+            <img
+                src="./logo.png"
+                alt="Logo Tequil'Island"
+                class="w-60 sm:w-72 h-auto object-contain drop-shadow-[0_10px_24px_rgba(0,0,0,0.65)]"
+                onerror="this.classList.add('hidden'); document.getElementById('logo-fallback-badge').classList.remove('hidden');"
+            >
+            <div id="logo-fallback-badge" class="hidden px-6 py-3 rounded-3xl bg-island-900/90 border-2 border-neon-gold shadow-[0_0_25px_rgba(251,191,36,0.45)] text-center">
+                <div class="text-2xl mb-0.5">🏝️</div>
+                <div class="font-arcade text-2xl sm:text-3xl tracking-wider text-neon-gold drop-shadow">TEQUIL'ISLAND</div>
+            </div>
+        </div>
 
-        <!-- BANDEAU DÉFILANT ">> FLASH INFO VILLA >>" -->
-        <div class="relative z-20 bg-[#1a0b33]/90 border-y border-neon-magenta/40 py-1.5 overflow-hidden shadow-lg backdrop-blur-md">
+        <!-- BANDEAU DÉFILANT ">> FLASH INFO LA VILLA >>" -->
+        <div class="relative z-20 bg-island-900/90 border-y border-neon-coral/40 py-1.5 overflow-hidden shadow-lg backdrop-blur-md">
             <div class="overflow-hidden whitespace-nowrap">
                 <div class="inline-block animate-marquee font-display font-black text-xs sm:text-sm tracking-wider uppercase">
-                    <span class="text-neon-pink mx-2">&gt;&gt;</span>
+                    <span class="text-neon-coral mx-2">&gt;&gt;</span>
                     <span class="text-neon-gold">FLASH INFO</span>
-                    <span class="text-neon-magenta">LA VILLA</span>
-                    <span class="text-neon-pink mx-2">&gt;&gt;</span>
+                    <span class="text-neon-cyan">LA VILLA</span>
+                    <span class="text-neon-coral mx-2">&gt;&gt;</span>
                     <span class="text-white/90">LES DOSSIERS DU CAMPUS SORTENT EN DIRECT SUR TEQUIL'ISLAND...</span>
-                    <span class="text-neon-pink mx-2">&gt;&gt;</span>
+                    <span class="text-neon-coral mx-2">&gt;&gt;</span>
                     <span class="text-neon-gold">FLASH INFO</span>
-                    <span class="text-neon-magenta">LA VILLA</span>
-                    <span class="text-neon-pink mx-2">&gt;&gt;</span>
-                    <span class="text-white/90">BALANCE TON DRAMA EN ANONYME AU CONFESSIONNAL &amp; FAIS GAGNER TON GROUPE...</span>
+                    <span class="text-neon-cyan">LA VILLA</span>
+                    <span class="text-neon-coral mx-2">&gt;&gt;</span>
+                    <span class="text-white/90">BALANCE TON DRAMA AU CONFESSIONNAL &amp; FAIS GAGNER TON GROUPE...</span>
                 </div>
             </div>
         </div>
@@ -194,31 +194,31 @@
     <section class="relative z-20 max-w-xl w-full mx-auto px-4 -mt-1 pb-3">
         <!-- Gros bouton pilule Corail-Orange -->
         <button id="open-modal-btn" type="button" class="confessionnal-pill-btn w-full py-3.5 sm:py-4 px-5 rounded-full text-white font-display font-black text-sm sm:text-base uppercase tracking-wide flex items-center justify-center gap-2.5 active:scale-[0.98] transition-all cursor-pointer">
-            <span class="text-xl sm:text-2xl drop-shadow">🌴</span>
+            <span class="text-xl sm:text-2xl drop-shadow">🎙️</span>
             <span class="leading-tight text-center">CONFESSIONNAL : BALANCE UN DRAMA</span>
         </button>
 
-        <!-- Micro-barre d'audience, bouton Coupe des Classes & tri rapide -->
+        <!-- Micro-barre d'audience, bouton Coupe des Dramas & tri rapide -->
         <div class="flex flex-wrap items-center justify-between gap-2 mt-4 mb-2 px-1">
             <div class="flex items-center gap-2 text-[11px] font-display font-bold text-slate-400">
                 <span>📋 <strong id="stat-total-problems" class="text-white">0</strong> dossiers</span>
                 <span>•</span>
-                <span>🔥 <strong id="stat-total-likes" class="text-neon-gold">0</strong> flammes</span>
-                <span id="new-live-pill" class="hidden animate-bounce px-2 py-0.5 rounded-full bg-neon-magenta text-white text-[10px] font-black uppercase">
-                    🔴 Nouveau !
+                <span>🔥 <strong id="stat-total-flames" class="text-neon-gold">0</strong> flammes</span>
+                <span id="new-live-pill" class="hidden animate-bounce px-2 py-0.5 rounded-full bg-neon-coral text-island-950 text-[10px] font-black uppercase">
+                    Nouveau !
                 </span>
             </div>
 
             <div class="flex items-center gap-1.5">
-                <!-- Bouton trophée Coupe des Classes -->
+                <!-- Bouton trophée Coupe des Dramas -->
                 <button id="toggle-cup-btn" type="button" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-neon-gold/15 hover:bg-neon-gold/25 border border-neon-gold/60 text-neon-gold font-display font-black text-[11px] uppercase tracking-wider transition-all cursor-pointer">
                     <span>🏆</span>
-                    <span>Coupe des Classes</span>
+                    <span>Coupe des Dramas</span>
                 </button>
 
                 <!-- Sélecteur de tri compact (Top Flammes / Récents) -->
                 <div class="inline-flex items-center bg-island-850 border border-white/10 rounded-full p-0.5 text-[11px] font-display font-bold">
-                    <button type="button" data-sort="popular" class="sort-tab px-2.5 py-1 rounded-full bg-neon-magenta text-white transition-all cursor-pointer">
+                    <button type="button" data-sort="popular" class="sort-tab px-2.5 py-1 rounded-full bg-neon-coral text-island-950 transition-all cursor-pointer">
                         🔥 Top
                     </button>
                     <button type="button" data-sort="recent" class="sort-tab px-2.5 py-1 rounded-full text-slate-400 hover:text-white transition-all cursor-pointer">
@@ -228,8 +228,8 @@
             </div>
         </div>
 
-        <!-- PANNEAU CLASSEMENT "🏆 COUPE DES CLASSES" (Podium Top 3 + Tableau 1 à 12) -->
-        <div id="cup-panel" class="mb-3 bg-island-900/95 backdrop-blur-md border border-neon-gold/50 rounded-3xl p-4 shadow-[0_0_24px_rgba(250,204,21,0.16)]">
+        <!-- PANNEAU CLASSEMENT "🏆 COUPE DES DRAMAS" (Strictement G1 à G12, Autre exclu) -->
+        <div id="cup-panel" class="mb-3 bg-island-900/95 backdrop-blur-md border border-neon-gold/50 rounded-3xl p-4 shadow-[0_0_24px_rgba(251,191,36,0.16)]">
             <div class="flex items-center justify-between gap-2 mb-3">
                 <div class="flex items-center gap-2">
                     <span class="text-lg">🏆</span>
@@ -238,7 +238,7 @@
                             Coupe des Dramas — Classement G1 à G12
                         </h2>
                         <p class="text-[10px] text-slate-400">
-                            +5 pts/drama validé • +2 pts/flamme 🔥 — Récompense à la clé !
+                            +5 pts/drama validé • +2 pts/flamme 🔥 (Autre hors classement)
                         </p>
                     </div>
                 </div>
@@ -247,7 +247,7 @@
                 </button>
             </div>
 
-            <!-- Podium Top 3 Classes -->
+            <!-- Podium Top 3 Groupes -->
             <div id="cup-podium-grid" class="grid grid-cols-3 gap-2">
                 <!-- Injecté par JS -->
             </div>
@@ -258,21 +258,16 @@
             </div>
         </div>
 
-        <!-- Pilules de filtrage par Groupe (Tous + G1 à G12) -->
+        <!-- Pilules de filtrage par Groupe (Tout + G1 à G12 + Autre) -->
         <div id="class-filters" class="flex items-center gap-1.5 overflow-x-auto py-1 no-scrollbar">
-            <!-- Injecté par JS -->
-        </div>
-
-        <!-- Pilules de catégories horizontales compactes -->
-        <div id="category-filters" class="flex items-center gap-1.5 overflow-x-auto py-1 no-scrollbar">
             <!-- Injecté par JS -->
         </div>
     </section>
 
     <!-- FLUX PRINCIPAL DES CARTES NÉON -->
     <main class="relative z-10 flex-1 max-w-xl w-full mx-auto px-4 pt-1 pb-24">
-        <!-- Panneau Privé RÉGIE / PROD' (visible uniquement après saisie du code secret) -->
-        <section id="admin-panel" class="hidden mb-6 bg-island-900/95 backdrop-blur-md border-2 border-neon-gold/75 rounded-3xl p-4 sm:p-5 shadow-[0_0_30px_rgba(250,204,21,0.2)]">
+        <!-- Panneau Privé RÉGIE PROD' (visible uniquement après saisie du code secret) -->
+        <section id="admin-panel" class="hidden mb-6 bg-island-900/95 backdrop-blur-md border-2 border-neon-gold/75 rounded-3xl p-4 sm:p-5 shadow-[0_0_30px_rgba(251,191,36,0.2)]">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3.5 border-b border-white/10">
                 <div class="flex items-center gap-2">
                     <span class="text-xl">🎬</span>
@@ -312,7 +307,7 @@
                 Aucun dossier n'a encore été diffusé. Passe au Confessionnal pour lancer le premier drama de ton groupe !
             </p>
             <div class="flex flex-wrap items-center justify-center gap-2">
-                <button id="empty-open-confessional-btn" type="button" class="px-4 py-2 rounded-full bg-neon-magenta hover:brightness-110 text-white text-xs font-display font-black uppercase cursor-pointer">
+                <button id="empty-open-confessional-btn" type="button" class="px-4 py-2 rounded-full bg-neon-coral hover:brightness-110 text-island-950 text-xs font-display font-black uppercase cursor-pointer">
                     🎙️ Ouvrir le Confessionnal
                 </button>
                 <button id="empty-reset-btn" type="button" class="hidden px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-display font-bold cursor-pointer">
@@ -321,6 +316,12 @@
             </div>
         </div>
     </main>
+
+    <!-- Bouton flottant rapide en bas à droite sur mobile -->
+    <button id="floating-confessional-btn" type="button" class="fixed bottom-5 right-4 z-30 sm:hidden px-4 py-3 rounded-full confessionnal-pill-btn text-white font-display font-black text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-2xl cursor-pointer">
+        <span>🎙️</span>
+        <span>Confessionnal</span>
+    </button>
 
     <!-- Pied de page discret -->
     <footer class="relative z-10 border-t border-white/10 bg-island-950/90 py-5 px-4 text-center text-[11px] text-slate-500">
@@ -334,14 +335,14 @@
         </div>
     </footer>
 
-    <!-- MODALE 1 : LE CONFESSIONNAL (Publier un drama avec Groupe G1 à G12 obligatoire) -->
+    <!-- MODALE 1 : LE CONFESSIONNAL (Sans rubriques, sans niveau de drama, avec G1..G12 + Autre hors classement) -->
     <div id="new-problem-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center sm:p-4 bg-black/80 backdrop-blur-md">
-        <div class="bg-island-900 border-t sm:border border-neon-pink/50 rounded-t-3xl sm:rounded-3xl shadow-2xl w-full max-w-md max-h-[92vh] overflow-y-auto">
+        <div class="bg-island-900 border-t sm:border border-neon-coral/50 rounded-t-3xl sm:rounded-3xl shadow-2xl w-full max-w-md max-h-[92vh] overflow-y-auto">
             <div class="px-5 py-4 border-b border-white/10 flex items-center justify-between sticky top-0 bg-island-900/95 backdrop-blur-md z-10">
                 <div class="flex items-center gap-2.5">
                     <span class="text-2xl">🌴</span>
                     <div>
-                        <span class="text-[10px] font-display font-black uppercase tracking-widest text-neon-pink block">Caméra allumée 🔴</span>
+                        <span class="text-[10px] font-display font-black uppercase tracking-widest text-neon-coral block">Caméra allumée</span>
                         <h3 class="font-display text-base font-black text-white uppercase">Le Confessionnal</h3>
                     </div>
                 </div>
@@ -351,11 +352,11 @@
             </div>
 
             <form id="problem-form" class="p-5 space-y-4">
-                <!-- Sélecteur obligatoire : Ton Groupe (G1 à G12) -->
+                <!-- Sélecteur obligatoire : Ton Groupe (G1 à G12 ou Autre hors classement) -->
                 <div>
                     <div class="flex items-center justify-between mb-1.5">
                         <label class="text-xs font-display font-bold uppercase tracking-wider text-slate-300">
-                            🎓 Ton Groupe (G1 à G12) <span class="text-neon-pink">*</span>
+                            🎓 Ton Groupe <span class="text-neon-coral">*</span>
                         </label>
                         <span id="selected-class-badge" class="text-[11px] font-display font-black text-neon-cyan">
                             Aucun choisi
@@ -363,60 +364,29 @@
                     </div>
                     <input type="hidden" id="problem-class" required value="">
                     <div id="class-grid-selector" class="grid grid-cols-6 gap-1.5">
-                        <!-- Boutons G1 à G12 injectés par JS -->
+                        <!-- Boutons G1 à G12 + bouton pleine largeur Autre (hors classement) injectés par JS -->
                     </div>
                     <p id="class-error-msg" class="hidden text-[11px] text-red-400 font-semibold mt-1">
-                        Sélectionne ton groupe de G1 à G12 pour gagner des points !
+                        Sélectionne un groupe (G1 à G12) ou « Autre (hors classement) » !
                     </p>
-                </div>
-
-                <!-- Catégorie -->
-                <div>
-                    <label for="problem-category" class="block text-xs font-display font-bold uppercase tracking-wider text-slate-300 mb-1.5">
-                        Rubrique du drama
-                    </label>
-                    <select id="problem-category" required class="w-full px-3.5 py-3 bg-island-950 border border-white/15 rounded-2xl text-sm font-semibold text-white focus:outline-none focus:border-neon-pink cursor-pointer">
-                        <option value="💥 ALERTE CLASH">💥 ALERTE CLASH</option>
-                        <option value="🍹 SOIRÉE & VILLA">🍹 SOIRÉE &amp; VILLA</option>
-                        <option value="📚 GALÈRE CAMPUS">📚 GALÈRE CAMPUS</option>
-                        <option value="💘 LOVE & TENTATION">💘 LOVE &amp; TENTATION</option>
-                        <option value="🤫 SECRET D'ÉTAGE">🤫 SECRET D'ÉTAGE</option>
-                    </select>
                 </div>
 
                 <!-- Ton drama -->
                 <div>
                     <div class="flex justify-between items-center mb-1.5">
                         <label for="problem-description" class="text-xs font-display font-bold uppercase tracking-wider text-slate-300">
-                            Balance ton dossier <span class="text-neon-pink">*</span>
+                            Balance ton dossier <span class="text-neon-coral">*</span>
                         </label>
                         <span id="char-counter" class="text-[11px] text-slate-400">0 / 320</span>
                     </div>
                     <textarea 
                         id="problem-description" 
-                        rows="3" 
+                        rows="4" 
                         required 
                         maxlength="320"
                         placeholder="Raconte le dossier ici..."
-                        class="w-full px-3.5 py-3 bg-island-950 border border-white/15 rounded-2xl text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-neon-pink resize-none"
+                        class="w-full px-3.5 py-3 bg-island-950 border border-white/15 rounded-2xl text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-neon-cyan resize-none"
                     ></textarea>
-                </div>
-
-                <!-- Niveau de Drama (1 à 5 flammes) -->
-                <div>
-                    <div class="flex items-center justify-between mb-1.5">
-                        <label class="text-xs font-display font-bold uppercase tracking-wider text-slate-300">
-                            Niveau de Drama
-                        </label>
-                        <span id="drama-label" class="text-xs font-display font-extrabold text-neon-gold">4/5 🔥🔥🔥🔥</span>
-                    </div>
-                    <div id="drama-selector" class="grid grid-cols-5 gap-2">
-                        <button type="button" data-level="1" class="drama-btn py-2 rounded-xl border border-neon-gold bg-neon-gold/20 text-neon-gold text-xs font-bold cursor-pointer">1🔥</button>
-                        <button type="button" data-level="2" class="drama-btn py-2 rounded-xl border border-neon-gold bg-neon-gold/20 text-neon-gold text-xs font-bold cursor-pointer">2🔥</button>
-                        <button type="button" data-level="3" class="drama-btn py-2 rounded-xl border border-neon-gold bg-neon-gold/20 text-neon-gold text-xs font-bold cursor-pointer">3🔥</button>
-                        <button type="button" data-level="4" class="drama-btn py-2 rounded-xl border border-neon-gold bg-neon-gold/20 text-neon-gold text-xs font-bold cursor-pointer">4🔥</button>
-                        <button type="button" data-level="5" class="drama-btn py-2 rounded-xl border border-white/15 bg-island-950 text-slate-400 text-xs font-bold cursor-pointer">5🔥</button>
-                    </div>
                 </div>
 
                 <!-- Identité -->
@@ -426,7 +396,7 @@
                             Signature
                         </label>
                         <label class="inline-flex items-center gap-1.5 text-xs text-neon-cyan font-semibold cursor-pointer select-none">
-                            <input type="checkbox" id="anon-toggle" class="rounded accent-neon-pink w-3.5 h-3.5" checked>
+                            <input type="checkbox" id="anon-toggle" class="rounded accent-neon-coral w-3.5 h-3.5" checked>
                             <span>Anonyme de la Villa</span>
                         </label>
                     </div>
@@ -437,7 +407,7 @@
                         disabled
                         value="ANONYME DE LA VILLA"
                         placeholder="Ton pseudo..."
-                        class="w-full px-3.5 py-2.5 bg-island-950/70 border border-white/10 rounded-2xl text-xs font-bold uppercase text-slate-300 focus:outline-none focus:border-neon-pink disabled:opacity-75"
+                        class="w-full px-3.5 py-2.5 bg-island-950/70 border border-white/10 rounded-2xl text-xs font-bold uppercase text-slate-300 focus:outline-none focus:border-neon-cyan disabled:opacity-75"
                     >
                 </div>
 
@@ -446,13 +416,13 @@
                     <span>🎙️</span>
                 </button>
                 <p class="text-[11px] text-center text-slate-400 leading-snug">
-                    🛡️ Ton dossier passe par la <strong class="text-slate-200">Régie Prod'</strong> avant diffusion. Chaque drama validé rapporte des points à ton groupe !
+                    🛡️ Ton dossier passe par la <strong class="text-slate-200">Régie Prod'</strong> avant diffusion. Les groupes G1 à G12 marquent des points à la Coupe !
                 </p>
             </form>
         </div>
     </div>
 
-    <!-- MODALE 2 : PARTAGER EN STORY INSTAGRAM -->
+    <!-- MODALE 2 : PARTAGER EN STORY INSTAGRAM (Sans rubrique ni niveau de drama) -->
     <div id="story-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-md">
         <div class="bg-island-900 border border-white/15 rounded-3xl shadow-2xl w-full max-w-sm overflow-hidden">
             <div class="px-4 py-3 border-b border-white/10 flex items-center justify-between">
@@ -476,16 +446,16 @@
                     </div>
 
                     <div id="story-header" class="text-[11px] font-display font-black uppercase tracking-wider text-neon-gold mb-2">
-                        💥 ALERTE CLASH — ANONYME DE LA VILLA :
+                        ANONYME DE LA VILLA :
                     </div>
 
-                    <p id="story-desc" class="text-sm font-medium text-white leading-relaxed mb-5 bg-island-950/75 p-4 rounded-2xl border border-neon-pink/60">
+                    <p id="story-desc" class="text-sm font-medium text-white leading-relaxed mb-5 bg-island-950/80 p-4 rounded-2xl border border-neon-cyan/50">
                         Contenu du drama...
                     </p>
 
-                    <div class="flex items-center justify-between pt-2 text-[11px]">
-                        <span id="story-drama-badge" class="font-black">🔥🔥🔥🔥</span>
-                        <span id="story-likes" class="font-display font-black text-neon-gold">🔥 0</span>
+                    <div class="flex items-center justify-between pt-2 text-xs">
+                        <span class="font-display font-bold text-white/80">Le Carnet des Problèmes</span>
+                        <span id="story-flames" class="font-display font-black text-neon-gold">🔥 0</span>
                     </div>
                 </div>
 
@@ -501,13 +471,13 @@
         </div>
     </div>
 
-    <!-- MODALE 3 : ACCÈS RÉGIE PRIVÉE (CODE SECRET SANS AUCUN INDICE) -->
+    <!-- MODALE 3 : ACCÈS RÉGIE PROD' -->
     <div id="admin-login-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-md">
         <div class="bg-island-900 border border-neon-gold/50 rounded-3xl shadow-2xl w-full max-w-xs overflow-hidden">
             <div class="px-5 py-4 border-b border-white/10 flex items-center justify-between">
                 <div class="flex items-center gap-2">
                     <span class="text-lg">🔐</span>
-                    <h3 class="font-display text-xs font-black uppercase tracking-wider text-neon-gold">Régie Privée</h3>
+                    <h3 class="font-display text-xs font-black uppercase tracking-wider text-neon-gold">Régie Prod'</h3>
                 </div>
                 <button id="close-admin-login-btn" type="button" class="text-slate-400 hover:text-white p-1.5 rounded-full bg-white/5 cursor-pointer">
                     <i data-lucide="x" class="w-4 h-4"></i>
@@ -515,7 +485,7 @@
             </div>
             <form id="admin-login-form" class="p-5 space-y-3.5">
                 <p class="text-xs text-slate-300 leading-relaxed">
-                    Accès réservé aux membres autorisés.
+                    Accès réservé à l'équipe de modération.
                 </p>
                 <div>
                     <input 
@@ -554,7 +524,7 @@
                 <div class="grid grid-cols-2 gap-3">
                     <div>
                         <label for="edit-drama-class" class="block text-[11px] font-display font-bold uppercase tracking-wider text-slate-400 mb-1.5">
-                            Groupe (G1 à G12)
+                            Groupe
                         </label>
                         <select id="edit-drama-class" class="w-full px-3 py-2.5 bg-island-950 border border-white/15 rounded-2xl text-xs font-bold text-neon-cyan focus:outline-none focus:border-neon-cyan">
                             <option value="1">G1</option>
@@ -569,6 +539,7 @@
                             <option value="10">G10</option>
                             <option value="11">G11</option>
                             <option value="12">G12</option>
+                            <option value="0">Autre (hors classement)</option>
                         </select>
                     </div>
                     <div>
@@ -608,7 +579,7 @@
     </div>
 
     <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
         import {
             getFirestore,
             collection,
@@ -620,24 +591,13 @@
             increment,
             query,
             where,
-            orderBy,
             limit,
             serverTimestamp
-        } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+        } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
-        /**
-         * ============================================================================
-         * 1. CODE SECRET RÉGIE
-         * ============================================================================
-         */
         const ADMIN_CODE = "TEQUIL2026";
-        const SESSION_REGIE_KEY = "tequilisland_regie_unlocked_v3";
+        const SESSION_REGIE_KEY = "tequilisland_regie_unlocked_v4";
 
-        /**
-         * ============================================================================
-         * 2. CONFIGURATION FIREBASE FIRESTORE (OPTIMISÉE POUR 1000+ CONNEXIONS)
-         * ============================================================================
-         */
         const firebaseConfig = {
             apiKey: "AIzaSyAWTGCPffK3m9l892zUR2Laglkgbhubtnc",
             authDomain: "tequilisland-carnet.firebaseapp.com",
@@ -648,7 +608,7 @@
             measurementId: "G-218GXC09BD"
         };
 
-        const COLLECTION_NAME = "tequilisland_dramas";
+        const COLLECTION_NAME = "dramas";
         const isFirebaseConfigured = Boolean(
             firebaseConfig.apiKey &&
             firebaseConfig.apiKey !== "YOUR_API_KEY" &&
@@ -668,61 +628,22 @@
             }
         }
 
-        /**
-         * Constantes & Stockage vierge au démarrage
-         */
-        const STORAGE_KEY_PROBLEMS = 'tequilisland_dramas_prod_v1';
-        const STORAGE_KEY_LIKES = 'tequilisland_likes_prod_v1';
+        const STORAGE_KEY_PROBLEMS = 'tequilisland_dramas_local_v4';
+        const STORAGE_KEY_FLAMES = 'tequilisland_flames_votes_v4';
 
+        // Groupes classés : strictement G1 à G12 (0 = Autre, hors classement)
         const CLASSES_LIST = Array.from({ length: 12 }, (_, idx) => idx + 1);
 
-        const CATEGORIES = [
-            { id: 'Toutes', label: 'Tous', emoji: '🌴' },
-            { id: '💥 ALERTE CLASH', label: 'Clash', emoji: '💥' },
-            { id: '🍹 SOIRÉE & VILLA', label: 'Soirée', emoji: '🍹' },
-            { id: '📚 GALÈRE CAMPUS', label: 'Campus', emoji: '📚' },
-            { id: '💘 LOVE & TENTATION', label: 'Love', emoji: '💘' },
-            { id: "🤫 SECRET D'ÉTAGE", label: 'Secret', emoji: '🤫' }
-        ];
-
-        const CATEGORY_STYLES = {
-            '💥 ALERTE CLASH': {
-                cardClass: 'card-neon-pink',
-                headerColor: 'text-neon-gold',
-                tagColor: 'text-neon-pink'
-            },
-            '🍹 SOIRÉE & VILLA': {
-                cardClass: 'card-neon-gold',
-                headerColor: 'text-neon-gold',
-                tagColor: 'text-neon-gold'
-            },
-            '📚 GALÈRE CAMPUS': {
-                cardClass: 'card-neon-cyan',
-                headerColor: 'text-neon-cyan',
-                tagColor: 'text-neon-cyan'
-            },
-            '💘 LOVE & TENTATION': {
-                cardClass: 'card-neon-coral',
-                headerColor: 'text-neon-coral',
-                tagColor: 'text-neon-coral'
-            },
-            "🤫 SECRET D'ÉTAGE": {
-                cardClass: 'card-neon-violet',
-                headerColor: 'text-purple-300',
-                tagColor: 'text-neon-violet'
-            }
-        };
+        const CARD_BORDERS = ['card-neon-cyan', 'card-neon-gold', 'card-neon-coral'];
 
         const urlParams = new URLSearchParams(window.location.search);
         const hasRegieQueryParam = urlParams.get('regie') === '1';
 
         let state = {
             problems: [],
-            likedIds: new Set(),
-            selectedCategory: 'Toutes',
+            flamedIds: new Set(),
             selectedClass: 'Toutes',
             sortBy: 'popular',
-            selectedDramaLevel: 4,
             selectedFormClass: null,
             activeStoryProblem: null,
             isAdmin: sessionStorage.getItem(SESSION_REGIE_KEY) === 'true',
@@ -730,6 +651,18 @@
             isCupOpen: true,
             initialLoadDone: false
         };
+
+        function formatGroupBadge(classNum) {
+            const num = Number(classNum);
+            return num === 0 ? 'Autre' : `G${num}`;
+        }
+
+        function normalizeClassNumber(val) {
+            if (val === 0 || val === '0') return 0;
+            const parsed = Number(val);
+            if (!Number.isFinite(parsed) || parsed < 0 || parsed > 12) return 1;
+            return Math.floor(parsed);
+        }
 
         document.addEventListener('DOMContentLoaded', () => {
             loadLocalUserVotes();
@@ -757,9 +690,9 @@
         }
 
         /**
-         * Écoute temps réel optimisée pour 1 000+ connexions simultanées :
-         * - Public : charge uniquement les 150 derniers dramas validés (status == 'approved')
-         * - Régie : charge les dramas en attente + validés pour modération
+         * Écoute temps réel Firestore sur la collection 'dramas' :
+         * - Public : where('status', '==', 'approved') + limit(200), trié côté client par createdAtMs décroissant (aucun index composite requis)
+         * - Régie : limit(250), trié côté client par createdAtMs décroissant
          */
         function subscribeToFirestoreLive() {
             if (unsubscribeFirestore) {
@@ -768,7 +701,7 @@
             }
 
             const q = state.isAdmin
-                ? query(collection(db, COLLECTION_NAME), orderBy('createdAtMs', 'desc'), limit(250))
+                ? query(collection(db, COLLECTION_NAME), limit(250))
                 : query(
                     collection(db, COLLECTION_NAME),
                     where('status', '==', 'approved'),
@@ -780,18 +713,22 @@
                 const items = [];
                 snapshot.forEach((docSnap) => {
                     const d = docSnap.data();
+                    const rawFlames = typeof d.flames === 'number'
+                        ? d.flames
+                        : (typeof d.likes === 'number' ? d.likes : 0);
+
                     items.push({
                         id: docSnap.id,
                         status: d.status || 'approved',
-                        classNumber: Number(d.classNumber) || 1,
-                        category: d.category || '💥 ALERTE CLASH',
+                        classNumber: normalizeClassNumber(d.classNumber),
                         author: d.author || 'ANONYME DE LA VILLA',
                         description: d.description || '',
-                        dramaLevel: d.dramaLevel || 4,
                         createdAt: d.createdAtMs || Date.now(),
-                        likes: typeof d.likes === 'number' ? d.likes : 0
+                        flames: Math.max(0, rawFlames)
                     });
                 });
+
+                items.sort((a, b) => b.createdAt - a.createdAt);
 
                 const newApprovedCount = items.filter(p => p.status === 'approved').length;
                 if (state.initialLoadDone && newApprovedCount > prevApprovedCount) {
@@ -805,25 +742,21 @@
                 renderAll();
             }, (err) => {
                 console.error('Erreur Firestore :', err);
+                showToast('Erreur de synchronisation avec la base de données.');
             });
         }
 
         function loadLocalUserVotes() {
             try {
-                const likes = localStorage.getItem(STORAGE_KEY_LIKES);
-                if (likes) state.likedIds = new Set(JSON.parse(likes));
+                const votes = localStorage.getItem(STORAGE_KEY_FLAMES);
+                if (votes) state.flamedIds = new Set(JSON.parse(votes));
             } catch (e) {}
         }
 
         function loadLocalProblems() {
             try {
                 const saved = localStorage.getItem(STORAGE_KEY_PROBLEMS);
-                if (saved) {
-                    state.problems = JSON.parse(saved);
-                } else {
-                    // Page 100 % vierge au démarrage
-                    state.problems = [];
-                }
+                state.problems = saved ? JSON.parse(saved) : [];
             } catch (e) {
                 state.problems = [];
             }
@@ -835,9 +768,9 @@
             } catch (e) {}
         }
 
-        function saveLikes() {
+        function saveFlamesVotes() {
             try {
-                localStorage.setItem(STORAGE_KEY_LIKES, JSON.stringify([...state.likedIds]));
+                localStorage.setItem(STORAGE_KEY_FLAMES, JSON.stringify([...state.flamedIds]));
             } catch (e) {}
         }
 
@@ -873,17 +806,21 @@
             return `il y a ${diffD}j`;
         }
 
+        /**
+         * Grille du Confessionnal : G1..G12 (6 colonnes) + bouton pleine largeur Autre (hors classement)
+         */
         function renderFormClassGrid() {
             const grid = document.getElementById('class-grid-selector');
             const badge = document.getElementById('selected-class-badge');
             const hiddenInput = document.getElementById('problem-class');
 
-            hiddenInput.value = state.selectedFormClass ? String(state.selectedFormClass) : '';
-            badge.textContent = state.selectedFormClass
-                ? `🎓 G${state.selectedFormClass} SÉLECTIONNÉ`
+            const hasSelection = state.selectedFormClass !== null && state.selectedFormClass !== undefined;
+            hiddenInput.value = hasSelection ? String(state.selectedFormClass) : '';
+            badge.textContent = hasSelection
+                ? `🎓 ${formatGroupBadge(state.selectedFormClass).toUpperCase()} SÉLECTIONNÉ`
                 : 'Aucun choisi';
 
-            grid.innerHTML = CLASSES_LIST.map(num => {
+            const groupBtns = CLASSES_LIST.map(num => {
                 const active = state.selectedFormClass === num;
                 return `
                     <button 
@@ -899,18 +836,35 @@
                     </button>
                 `;
             }).join('');
+
+            const isAutreActive = state.selectedFormClass === 0;
+            const autreBtn = `
+                <button 
+                    type="button" 
+                    data-class-num="0" 
+                    class="form-class-btn col-span-6 py-2.5 rounded-xl border text-xs font-display font-black transition-all cursor-pointer ${
+                        isAutreActive
+                        ? 'bg-neon-gold text-island-950 border-neon-gold shadow-[0_0_14px_rgba(251,191,36,0.55)]'
+                        : 'bg-island-950 text-slate-300 border-white/15 hover:border-neon-gold/60 hover:text-white'
+                    }"
+                >
+                    🎓 Autre (hors classement)
+                </button>
+            `;
+
+            grid.innerHTML = groupBtns + autreBtn;
         }
 
         /**
-         * Calcul du classement "Coupe des Classes" (G1 à G12) :
-         * +5 pts par drama validé + 2 pts par réaction 🔥
+         * Calcul du classement "Coupe des Dramas" (strictement G1 à G12, classNumber === 0 exclu) :
+         * +5 pts par drama validé + 2 pts par flamme 🔥
          */
         function computeClassLeaderboard() {
             const approved = state.problems.filter(p => p.status === 'approved');
             const board = CLASSES_LIST.map(classNum => ({
                 classNumber: classNum,
                 dramasCount: 0,
-                likesCount: 0,
+                flamesCount: 0,
                 points: 0
             }));
 
@@ -918,14 +872,14 @@
                 const cNum = Number(p.classNumber);
                 if (cNum >= 1 && cNum <= 12) {
                     const entry = board[cNum - 1];
-                    const likes = p.likes || 0;
+                    const flames = p.flames || 0;
                     entry.dramasCount += 1;
-                    entry.likesCount += likes;
-                    entry.points += 5 + (likes * 2);
+                    entry.flamesCount += flames;
+                    entry.points += 5 + (flames * 2);
                 }
             });
 
-            board.sort((a, b) => b.points - a.points || b.likesCount - a.likesCount || a.classNumber - b.classNumber);
+            board.sort((a, b) => b.points - a.points || b.flamesCount - a.flamesCount || a.classNumber - b.classNumber);
             return board;
         }
 
@@ -982,11 +936,14 @@
             }).join('');
         }
 
+        /**
+         * Barre de filtres : 'Tout', 'G1'..'G12', et 'Autre'
+         */
         function renderClassFilters() {
             const approved = state.problems.filter(p => p.status === 'approved');
             const counts = {};
             approved.forEach(p => {
-                const c = Number(p.classNumber);
+                const c = normalizeClassNumber(p.classNumber);
                 counts[c] = (counts[c] || 0) + 1;
             });
 
@@ -1003,7 +960,8 @@
                         : 'bg-island-850/90 text-slate-300 border-white/10 hover:border-neon-cyan/50 hover:text-white'
                     }"
                 >
-                    <span>🎓 Tous les groupes</span>
+                    <span>Tout</span>
+                    <span class="px-1.5 py-0.2 rounded-full text-[10px] ${allActive ? 'bg-island-950/20 text-island-950' : 'bg-white/10 text-slate-300'}">${approved.length}</span>
                 </button>
             `;
 
@@ -1026,52 +984,45 @@
                 `;
             }).join('');
 
-            container.innerHTML = allBtn + classBtns;
-        }
+            const isAutreSelected = state.selectedClass === 0;
+            const autreCount = counts[0] || 0;
+            const autreBtn = `
+                <button 
+                    type="button"
+                    data-class="0"
+                    class="class-filter-pill inline-flex items-center gap-1 px-3 py-1 rounded-full text-[11px] font-display font-extrabold border transition-all whitespace-nowrap cursor-pointer ${
+                        isAutreSelected
+                        ? 'bg-neon-gold text-island-950 border-neon-gold shadow-md'
+                        : 'bg-island-850/90 text-slate-300 border-white/10 hover:border-neon-gold/50 hover:text-white'
+                    }"
+                >
+                    <span>Autre</span>
+                    <span class="px-1.5 py-0.2 rounded-full text-[10px] ${isAutreSelected ? 'bg-island-950/20 text-island-950' : 'bg-white/10 text-slate-300'}">${autreCount}</span>
+                </button>
+            `;
 
-        function renderCategoryFilters() {
-            const container = document.getElementById('category-filters');
-            container.innerHTML = CATEGORIES.map(cat => {
-                const isActive = state.selectedCategory === cat.id;
-                return `
-                    <button 
-                        type="button"
-                        data-category="${escapeHTML(cat.id)}"
-                        class="category-pill inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-display font-extrabold border transition-all whitespace-nowrap cursor-pointer ${
-                            isActive
-                            ? 'bg-neon-gold text-island-950 border-neon-gold shadow-md'
-                            : 'bg-island-850/90 text-slate-300 border-white/10 hover:border-white/30 hover:text-white'
-                        }"
-                    >
-                        <span>${cat.emoji}</span>
-                        <span>${escapeHTML(cat.label)}</span>
-                    </button>
-                `;
-            }).join('');
+            container.innerHTML = allBtn + classBtns + autreBtn;
         }
 
         function updateStats() {
             const approvedList = state.problems.filter(p => p.status === 'approved');
             const totalProblems = approvedList.length;
-            const totalLikes = approvedList.reduce((sum, p) => sum + (p.likes || 0), 0);
+            const totalFlames = approvedList.reduce((sum, p) => sum + (p.flames || 0), 0);
             document.getElementById('stat-total-problems').textContent = totalProblems;
-            document.getElementById('stat-total-likes').textContent = totalLikes;
+            document.getElementById('stat-total-flames').textContent = totalFlames;
         }
 
         function getApprovedFilteredProblems() {
-            let list = state.problems.filter(p =>
+            const list = state.problems.filter(p =>
                 p.status === 'approved' &&
-                (state.selectedCategory === 'Toutes' || p.category === state.selectedCategory) &&
-                (state.selectedClass === 'Toutes' || Number(p.classNumber) === Number(state.selectedClass))
+                (state.selectedClass === 'Toutes' || normalizeClassNumber(p.classNumber) === Number(state.selectedClass))
             );
 
             list.sort((a, b) => {
                 if (state.sortBy === 'popular') {
-                    return b.likes - a.likes || b.createdAt - a.createdAt;
-                } else if (state.sortBy === 'recent') {
-                    return b.createdAt - a.createdAt;
+                    return b.flames - a.flames || b.createdAt - a.createdAt;
                 }
-                return 0;
+                return b.createdAt - a.createdAt;
             });
 
             return list;
@@ -1098,21 +1049,21 @@
 
             pendingEmpty.classList.add('hidden');
             pendingFeed.innerHTML = pendingList.map(p => {
-                const flames = '🔥'.repeat(p.dramaLevel || 4);
-                const cNum = Number(p.classNumber) || 1;
+                const cNum = normalizeClassNumber(p.classNumber);
+                const groupLabel = formatGroupBadge(cNum);
+                const badgeStyle = cNum === 0
+                    ? 'bg-neon-gold/20 border-neon-gold/50 text-neon-gold'
+                    : 'bg-neon-cyan/20 border-neon-cyan/50 text-neon-cyan';
+
                 return `
                     <div class="bg-island-950/90 border border-neon-gold/35 rounded-2xl p-3.5 sm:p-4 space-y-2.5" data-pending-id="${p.id}">
                         <div class="flex flex-wrap items-center justify-between gap-2">
                             <div class="flex flex-wrap items-center gap-1.5 font-display text-[11px] font-black uppercase tracking-wide text-neon-gold">
-                                <span class="px-2 py-0.5 rounded-full bg-neon-cyan/20 border border-neon-cyan/50 text-neon-cyan">🎓 G${cNum}</span>
-                                <span>${escapeHTML(p.category)}</span>
-                                <span class="text-white/50"> — </span>
+                                <span class="px-2 py-0.5 rounded-full border ${badgeStyle}">🎓 ${escapeHTML(groupLabel)}</span>
+                                <span class="text-white/50">•</span>
                                 <span class="text-white">${escapeHTML((p.author || 'ANONYME DE LA VILLA').toUpperCase())}</span>
                             </div>
-                            <div class="flex items-center gap-2 text-[11px]">
-                                <span>${flames}</span>
-                                <span class="text-slate-400">${formatRelativeTime(p.createdAt)}</span>
-                            </div>
+                            <span class="text-[11px] text-slate-400">${formatRelativeTime(p.createdAt)}</span>
                         </div>
 
                         <p class="text-xs sm:text-sm text-slate-100 leading-relaxed bg-island-900/90 p-3 rounded-xl border border-white/10 whitespace-pre-line">
@@ -1139,7 +1090,6 @@
             updateStats();
             renderCupPanel();
             renderClassFilters();
-            renderCategoryFilters();
             renderPendingAdminPanel();
 
             const feed = document.getElementById('problems-feed');
@@ -1150,40 +1100,41 @@
             if (list.length === 0) {
                 feed.innerHTML = '';
                 emptyState.classList.remove('hidden');
-                const hasFilter = state.selectedClass !== 'Toutes' || state.selectedCategory !== 'Toutes';
+                const hasFilter = state.selectedClass !== 'Toutes';
                 emptyResetBtn.classList.toggle('hidden', !hasFilter);
                 return;
             }
 
             emptyState.classList.add('hidden');
-            feed.innerHTML = list.map(problem => createNeonCardHTML(problem)).join('');
+            feed.innerHTML = list.map((problem, index) => createNeonCardHTML(problem, index)).join('');
             lucide.createIcons({ nodes: [feed] });
         }
 
         /**
-         * Carte Drama épurée : UNE SEULE réaction disponible (🔥 + compteur)
+         * Carte Drama épurée : badge Groupe (G1..G12 ou Autre), auteur, texte, réaction unique 🔥 + Story
          */
-        function createNeonCardHTML(problem) {
-            const isLiked = state.likedIds.has(problem.id);
-            const dramaLevel = problem.dramaLevel || 4;
-            const flames = '🔥'.repeat(dramaLevel);
-            const classNum = Number(problem.classNumber) || 1;
-
-            const style = CATEGORY_STYLES[problem.category] || CATEGORY_STYLES['💥 ALERTE CLASH'];
+        function createNeonCardHTML(problem, index = 0) {
+            const isFlamed = state.flamedIds.has(problem.id);
+            const classNum = normalizeClassNumber(problem.classNumber);
+            const groupLabel = formatGroupBadge(classNum);
+            const borderClass = CARD_BORDERS[index % CARD_BORDERS.length];
             const authorUpper = (problem.author || 'ANONYME DE LA VILLA').toUpperCase();
 
+            const badgeClasses = classNum === 0
+                ? 'bg-neon-gold/15 border-neon-gold/60 text-neon-gold'
+                : 'bg-neon-cyan/15 border-neon-cyan/60 text-neon-cyan';
+
             return `
-                <article class="bg-island-850/95 backdrop-blur-md ${style.cardClass} rounded-[22px] p-4 sm:p-5 transition-all" data-problem-id="${problem.id}">
+                <article class="bg-island-850/95 backdrop-blur-md ${borderClass} rounded-[22px] p-4 sm:p-5 transition-all" data-problem-id="${problem.id}">
                     
-                    <!-- En-tête de carte avec Badge Groupe G1 à G12 + Rubrique + Auteur -->
-                    <div class="flex items-start justify-between gap-2 mb-2">
-                        <div class="flex flex-wrap items-center gap-1.5 font-display text-xs sm:text-sm font-black uppercase tracking-wide leading-snug">
-                            <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-neon-cyan/15 border border-neon-cyan/60 text-neon-cyan text-[10px] sm:text-[11px] font-black tracking-wider">
-                                🎓 G${classNum}
+                    <!-- En-tête de carte avec Badge Groupe (G1..G12 ou Autre) + Auteur -->
+                    <div class="flex items-start justify-between gap-2 mb-2.5">
+                        <div class="flex flex-wrap items-center gap-2 font-display text-xs sm:text-sm font-black uppercase tracking-wide leading-snug">
+                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full border ${badgeClasses} text-[10px] sm:text-[11px] font-black tracking-wider">
+                                🎓 ${escapeHTML(groupLabel)}
                             </span>
-                            <span class="${style.tagColor}">${escapeHTML(problem.category)}</span>
-                            <span class="text-white/70"> — </span>
-                            <span class="${style.headerColor}">${escapeHTML(authorUpper)} :</span>
+                            <span class="text-white/40">•</span>
+                            <span class="text-neon-gold">${escapeHTML(authorUpper)} :</span>
                         </div>
 
                         <div class="flex items-center gap-1.5 shrink-0">
@@ -1201,33 +1152,25 @@
                         ${escapeHTML(problem.description)}
                     </p>
 
-                    <!-- Ligne inférieure : Niveau de Drama + Unique Réaction 🔥 + Partage Story -->
+                    <!-- Ligne inférieure : Unique Réaction 🔥 + Partage Story -->
                     <div class="flex items-center justify-between gap-2 pt-1">
-                        <div class="flex items-center gap-1.5 text-xs sm:text-sm font-display font-bold text-slate-300">
-                            <span>Drama :</span>
-                            <span class="tracking-wider drop-shadow-[0_0_8px_rgba(255,140,0,0.65)]">${flames}</span>
-                        </div>
+                        <button 
+                            type="button"
+                            data-id="${problem.id}"
+                            class="flame-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs sm:text-sm font-display font-black transition-all active:scale-95 cursor-pointer ${
+                                isFlamed
+                                ? 'bg-gradient-to-r from-neon-coral to-neon-pink text-white border border-white/40 shadow-[0_0_16px_rgba(251,113,133,0.65)]'
+                                : 'bg-[#1b264a] hover:bg-[#24325e] text-white border border-white/15'
+                            }"
+                            aria-label="Réagir avec une flamme"
+                        >
+                            <span class="text-base leading-none ${isFlamed ? 'animate-pop' : ''}">🔥</span>
+                            <span class="text-neon-gold">${problem.flames}</span>
+                        </button>
 
-                        <div class="flex items-center gap-2">
-                            <!-- UNIQUE RÉACTION DISPONIBLE : LA FLAMME 🔥 -->
-                            <button 
-                                type="button"
-                                data-id="${problem.id}"
-                                class="like-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs sm:text-sm font-display font-black transition-all active:scale-95 cursor-pointer ${
-                                    isLiked
-                                    ? 'bg-gradient-to-r from-neon-magenta to-neon-coral text-white border border-white/40 shadow-[0_0_16px_rgba(255,46,147,0.65)]'
-                                    : 'bg-[#21163b] hover:bg-[#2b1d4d] text-white border border-white/15'
-                                }"
-                                aria-label="Réagir avec une flamme"
-                            >
-                                <span class="text-base leading-none ${isLiked ? 'animate-pop' : ''}">🔥</span>
-                                <span class="text-neon-gold">${problem.likes}</span>
-                            </button>
-
-                            <button type="button" data-id="${problem.id}" class="share-story-btn p-2 rounded-full bg-white/5 hover:bg-white/15 text-slate-300 hover:text-neon-gold transition-colors cursor-pointer" title="Partager en Story">
-                                <i data-lucide="instagram" class="w-4 h-4"></i>
-                            </button>
-                        </div>
+                        <button type="button" data-id="${problem.id}" class="share-story-btn p-2 rounded-full bg-white/5 hover:bg-white/15 text-slate-300 hover:text-neon-gold transition-colors cursor-pointer" title="Partager en Story">
+                            <i data-lucide="instagram" class="w-4 h-4"></i>
+                        </button>
                     </div>
                 </article>
             `;
@@ -1247,7 +1190,7 @@
         function openEditDramaModal(problem) {
             const modal = document.getElementById('edit-drama-modal');
             document.getElementById('edit-drama-id').value = problem.id;
-            document.getElementById('edit-drama-class').value = String(Number(problem.classNumber) || 1);
+            document.getElementById('edit-drama-class').value = String(normalizeClassNumber(problem.classNumber));
             document.getElementById('edit-drama-author').value = problem.author || 'ANONYME DE LA VILLA';
             document.getElementById('edit-drama-text').value = problem.description || '';
             modal.classList.remove('hidden');
@@ -1257,11 +1200,11 @@
         function openStoryModal(problem) {
             state.activeStoryProblem = problem;
             const storyModal = document.getElementById('story-modal');
-            document.getElementById('story-class-pill').textContent = `🎓 G${Number(problem.classNumber) || 1}`;
-            document.getElementById('story-drama-badge').textContent = '🔥'.repeat(problem.dramaLevel || 4);
-            document.getElementById('story-header').textContent = `${problem.category} — ${(problem.author || 'ANONYME DE LA VILLA').toUpperCase()} :`;
+            const groupLabel = formatGroupBadge(problem.classNumber);
+            document.getElementById('story-class-pill').textContent = `🎓 ${groupLabel}`;
+            document.getElementById('story-header').textContent = `${(problem.author || 'ANONYME DE LA VILLA').toUpperCase()} :`;
             document.getElementById('story-desc').textContent = problem.description;
-            document.getElementById('story-likes').textContent = `🔥 ${problem.likes}`;
+            document.getElementById('story-flames').textContent = `🔥 ${problem.flames}`;
             storyModal.classList.remove('hidden');
             storyModal.classList.add('flex');
         }
@@ -1269,6 +1212,7 @@
         function setupEventListeners() {
             const modal = document.getElementById('new-problem-modal');
             const openModalBtn = document.getElementById('open-modal-btn');
+            const floatingModalBtn = document.getElementById('floating-confessional-btn');
             const closeModalBtn = document.getElementById('close-modal-btn');
             const problemForm = document.getElementById('problem-form');
             const descInput = document.getElementById('problem-description');
@@ -1283,6 +1227,7 @@
             };
 
             openModalBtn.addEventListener('click', openConfessional);
+            floatingModalBtn.addEventListener('click', openConfessional);
             document.getElementById('empty-open-confessional-btn').addEventListener('click', openConfessional);
 
             const closeModal = () => {
@@ -1294,7 +1239,7 @@
                 if (e.target === modal) closeModal();
             });
 
-            // Coupe des Classes
+            // Coupe des Dramas
             document.getElementById('toggle-cup-btn').addEventListener('click', () => {
                 state.isCupOpen = !state.isCupOpen;
                 renderCupPanel();
@@ -1311,7 +1256,7 @@
                 renderAll();
             });
 
-            // Connexion / Déconnexion Régie BDE par code secret SHA-256 (aucun indice)
+            // Connexion / Déconnexion Régie Prod'
             const adminLoginModal = document.getElementById('admin-login-modal');
             const adminLoginForm = document.getElementById('admin-login-form');
             document.getElementById('toggle-admin-btn').addEventListener('click', () => {
@@ -1346,7 +1291,7 @@
                     if (db) subscribeToFirestoreLive();
                     else renderAll();
                     window.scrollTo({ top: 0, behavior: 'smooth' });
-                    showToast('Régie Prod’ déverrouillée 🎬');
+                    showToast("Régie Prod' déverrouillée 🎬");
                 } else {
                     errEl.classList.remove('hidden');
                 }
@@ -1358,19 +1303,10 @@
                 updateAdminUI();
                 if (db) subscribeToFirestoreLive();
                 else renderAll();
-                showToast('Régie verrouillée 🔒');
+                showToast("Régie Prod' verrouillée 🔒");
             });
 
-            document.getElementById('disable-admin-btn').addEventListener('click', () => {
-                state.isAdmin = false;
-                sessionStorage.removeItem(SESSION_REGIE_KEY);
-                updateAdminUI();
-                if (db) subscribeToFirestoreLive();
-                else renderAll();
-                showToast('Régie BDE verrouillée 🔒');
-            });
-
-            // Actions Régie BDE (Publier / Éditer / Refuser)
+            // Actions Régie Prod' (Publier / Éditer / Refuser)
             const pendingFeed = document.getElementById('pending-feed');
             pendingFeed.addEventListener('click', async (e) => {
                 const approveBtn = e.target.closest('.approve-drama-btn');
@@ -1424,7 +1360,7 @@
 
             async function saveEditedDrama(publishNow) {
                 const id = document.getElementById('edit-drama-id').value;
-                const newClass = Number(document.getElementById('edit-drama-class').value) || 1;
+                const newClass = normalizeClassNumber(document.getElementById('edit-drama-class').value);
                 const newAuthor = document.getElementById('edit-drama-author').value.trim().toUpperCase() || 'ANONYME DE LA VILLA';
                 const newText = document.getElementById('edit-drama-text').value.trim();
                 if (!newText) return;
@@ -1457,7 +1393,7 @@
                 await saveEditedDrama(false);
             });
 
-            // Sélection de Classe 1 à 12 dans le Confessionnal
+            // Sélection du Groupe (G1 à G12 ou Autre = 0) dans le Confessionnal
             document.getElementById('class-grid-selector').addEventListener('click', (e) => {
                 const btn = e.target.closest('.form-class-btn');
                 if (!btn) return;
@@ -1478,23 +1414,6 @@
                 }
             });
 
-            // Sélecteur flammes Drama (1 à 5)
-            const dramaBtns = document.querySelectorAll('.drama-btn');
-            const dramaLabel = document.getElementById('drama-label');
-            dramaBtns.forEach(btn => {
-                btn.addEventListener('click', () => {
-                    const level = parseInt(btn.dataset.level, 10);
-                    state.selectedDramaLevel = level;
-                    dramaLabel.textContent = `${level}/5 ${'🔥'.repeat(level)}`;
-                    dramaBtns.forEach(b => {
-                        const bLevel = parseInt(b.dataset.level, 10);
-                        b.className = bLevel <= level
-                            ? 'drama-btn py-2 rounded-xl border border-neon-gold bg-neon-gold/20 text-neon-gold text-xs font-bold cursor-pointer'
-                            : 'drama-btn py-2 rounded-xl border border-white/15 bg-island-950 text-slate-400 text-xs font-bold cursor-pointer';
-                    });
-                });
-            });
-
             descInput.addEventListener('input', () => {
                 charCounter.textContent = `${descInput.value.length} / 320`;
             });
@@ -1502,13 +1421,12 @@
             // Soumission d'un drama -> statut 'pending'
             problemForm.addEventListener('submit', async (e) => {
                 e.preventDefault();
-                const classNumber = Number(state.selectedFormClass);
-                if (!classNumber || classNumber < 1 || classNumber > 12) {
+                if (state.selectedFormClass === null || state.selectedFormClass === undefined) {
                     document.getElementById('class-error-msg').classList.remove('hidden');
                     return;
                 }
 
-                const category = document.getElementById('problem-category').value;
+                const classNumber = normalizeClassNumber(state.selectedFormClass);
                 const description = descInput.value.trim();
                 const author = anonToggle.checked
                     ? 'ANONYME DE LA VILLA'
@@ -1520,12 +1438,10 @@
                 const payload = {
                     status: 'pending',
                     classNumber,
-                    category,
                     author,
                     description,
-                    dramaLevel: state.selectedDramaLevel,
                     createdAtMs: nowMs,
-                    likes: 1
+                    flames: 1
                 };
 
                 problemForm.reset();
@@ -1537,15 +1453,17 @@
                 charCounter.textContent = '0 / 320';
                 closeModal();
 
+                const groupLabel = formatGroupBadge(classNumber);
+
                 if (db) {
                     try {
                         const docRef = await addDoc(collection(db, COLLECTION_NAME), {
                             ...payload,
                             createdAt: serverTimestamp()
                         });
-                        state.likedIds.add(docRef.id);
-                        saveLikes();
-                        showToast(`🎙️ Dossier enregistré pour G${classNumber} ! La Régie le valide avant diffusion.`);
+                        state.flamedIds.add(docRef.id);
+                        saveFlamesVotes();
+                        showToast(`🎙️ Dossier enregistré (${groupLabel}) ! La Régie le valide avant diffusion.`);
                     } catch (err) {
                         console.error(err);
                         showToast("Erreur lors de l'envoi.");
@@ -1553,11 +1471,11 @@
                 } else {
                     const localItem = { id: 'ti-' + nowMs, ...payload, createdAt: nowMs };
                     state.problems.unshift(localItem);
-                    state.likedIds.add(localItem.id);
+                    state.flamedIds.add(localItem.id);
                     saveLocalProblems();
-                    saveLikes();
+                    saveFlamesVotes();
                     renderAll();
-                    showToast(`🎙️ Dossier enregistré pour G${classNumber} ! La Régie le valide avant diffusion.`);
+                    showToast(`🎙️ Dossier enregistré (${groupLabel}) ! La Régie le valide avant diffusion.`);
                 }
             });
 
@@ -1566,7 +1484,7 @@
                 document.querySelectorAll('.sort-tab').forEach(tab => {
                     const active = tab.dataset.sort === state.sortBy;
                     tab.className = active
-                        ? 'sort-tab px-2.5 py-1 rounded-full bg-neon-magenta text-white transition-all cursor-pointer'
+                        ? 'sort-tab px-2.5 py-1 rounded-full bg-neon-coral text-island-950 transition-all cursor-pointer'
                         : 'sort-tab px-2.5 py-1 rounded-full text-slate-400 hover:text-white transition-all cursor-pointer';
                 });
             }
@@ -1578,7 +1496,7 @@
                 });
             });
 
-            // Filtres par Classe
+            // Filtres par Groupe (Tout, G1..G12, Autre)
             document.getElementById('class-filters').addEventListener('click', (e) => {
                 const pill = e.target.closest('.class-filter-pill');
                 if (!pill) return;
@@ -1587,16 +1505,7 @@
                 renderAll();
             });
 
-            // Filtres catégories
-            document.getElementById('category-filters').addEventListener('click', (e) => {
-                const pill = e.target.closest('.category-pill');
-                if (!pill) return;
-                state.selectedCategory = pill.dataset.category;
-                renderAll();
-            });
-
             document.getElementById('empty-reset-btn').addEventListener('click', () => {
-                state.selectedCategory = 'Toutes';
                 state.selectedClass = 'Toutes';
                 renderAll();
             });
@@ -1618,22 +1527,22 @@
                     return;
                 }
 
-                const likeBtn = e.target.closest('.like-btn');
-                if (likeBtn) {
-                    const id = likeBtn.dataset.id;
+                const flameBtn = e.target.closest('.flame-btn');
+                if (flameBtn) {
+                    const id = flameBtn.dataset.id;
                     const problem = state.problems.find(p => p.id === id);
                     if (!problem) return;
 
-                    const alreadyLiked = state.likedIds.has(id);
-                    const delta = alreadyLiked ? -1 : 1;
-                    if (alreadyLiked) state.likedIds.delete(id);
-                    else state.likedIds.add(id);
-                    saveLikes();
+                    const alreadyFlamed = state.flamedIds.has(id);
+                    const delta = alreadyFlamed ? -1 : 1;
+                    if (alreadyFlamed) state.flamedIds.delete(id);
+                    else state.flamedIds.add(id);
+                    saveFlamesVotes();
 
                     if (db) {
-                        await updateDoc(doc(db, COLLECTION_NAME, id), { likes: increment(delta) });
+                        await updateDoc(doc(db, COLLECTION_NAME, id), { flames: increment(delta) });
                     } else {
-                        problem.likes = Math.max(0, problem.likes + delta);
+                        problem.flames = Math.max(0, (problem.flames || 0) + delta);
                         saveLocalProblems();
                         renderAll();
                     }
@@ -1663,7 +1572,8 @@
             document.getElementById('copy-story-text-btn').addEventListener('click', () => {
                 const p = state.activeStoryProblem;
                 if (!p) return;
-                const txt = `🌴 TEQUIL'ISLAND — 🎓 G${Number(p.classNumber) || 1} (${p.category})\n"${p.description}"\n🔥 ${p.likes} sur Le Carnet des Problèmes !`;
+                const groupLabel = formatGroupBadge(p.classNumber);
+                const txt = `🌴 TEQUIL'ISLAND — 🎓 ${groupLabel}\n"${p.description}"\n🔥 ${p.flames} sur Le Carnet des Problèmes !`;
                 const ta = document.createElement('textarea');
                 ta.value = txt;
                 document.body.appendChild(ta);
