@@ -739,7 +739,6 @@
         /**
          * ============================================================================
          * 2. CONFIGURATION FIREBASE FIRESTORE (OPTIMISÉE POUR 1000+ CONNEXIONS)
-         * Colle ici les identifiants de ton projet Firebase pour activer le direct
          * ============================================================================
          */
         const firebaseConfig = {
@@ -748,7 +747,8 @@
             projectId: "tequilisland-carnet",
             storageBucket: "tequilisland-carnet.firebasestorage.app",
             messagingSenderId: "708416367207",
-            appId: "1:708416367207:web:45791225875cfb6b8642c2"
+            appId: "1:708416367207:web:45791225875cfb6b8642c2",
+            measurementId: "G-218GXC09BD"
         };
 
         const COLLECTION_NAME = "tequilisland_dramas";
@@ -875,8 +875,7 @@
                 : query(
                     collection(db, COLLECTION_NAME),
                     where('status', '==', 'approved'),
-                    orderBy('createdAtMs', 'desc'),
-                    limit(150)
+                    limit(200)
                 );
 
             unsubscribeFirestore = onSnapshot(q, (snapshot) => {
